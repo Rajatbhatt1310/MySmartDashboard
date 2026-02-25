@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Smart Event Dashboard</h1>
+        </header>
+
+        <div class="layout">
+
+            <form class="card form-box">
+
+                <h2>Add New Event</h2>
+
+                <label>Event Title</label>
+                <input type="text" id="title" required>
+
+                <label>Date</label>
+                <input type="date" id="date" required>
+
+                <label>Category</label>
+                <select id="ctg">
+                    <option>Conference</option>
+                    <option>Classes</option>
+                    <option>Test</option>
+                </select>
+
+                <button type="submit" class="add-btn">Add Event</button>
+
+            </form>
+
+
+            <section class="card event-box">
+
+                <h2>My Events</h2>
+
+                <p class="emptyMsg">No events yet. Add your first event!</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Event</th>
+                            <th>Date</th>
+                            <th>Category</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+
+                    <tbody></tbody>
+                </table>
+
+            </section>
+
+        </div>
+
+
+        <footer class="card key-box">
+            <p>You Pressed: <span id="key-display">None</span></p>
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
